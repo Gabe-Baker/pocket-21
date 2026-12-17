@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09231e">
+  <title>Pocket 21 · Blackjack trainer</title>
+  <meta name="description" content="Play a hand of blackjack, check your decisions against basic strategy, and learn the signals for your first casino visit. Practice chips only.">
+  <link rel="icon" href="art/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <h1><img src="art/mark.svg" width="38" height="38" alt="">Pocket <i>21</i></h1>
+      <nav aria-label="Blackjack trainer">
+        <button data-page="table" aria-current="page"><span data-icon="cards"></span>Table</button>
+        <button data-page="history"><span data-icon="history"></span>History</button>
+        <button data-page="strategy"><span data-icon="grid"></span>Strategy</button>
+        <button data-page="guide"><span data-icon="book"></span>Casino guide</button>
+      </nav>
+      <div class="tools">
+        <button id="sound" class="icon" aria-label="Sound" aria-pressed="false"></button>
+        <button id="settings" data-command="settings" class="icon" aria-label="Table settings" title="Table settings"><span data-icon="settings"></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="table" aria-label="Practice table">
+      <div class="felt">
+        <div class="ornaments" aria-hidden="true"><div class="deck"></div><div class="stacks"></div></div>
+        <div class="round" id="round"></div>
+        <div class="scene">
+          <div id="dealer" class="seat"></div>
+          <div class="inscription">
+            <svg class="arc" viewBox="0 0 1200 128" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M-10-10Q600 249 1210-10M-10-23Q600 235 1210-23" />
+            </svg>
+            <div id="message" role="status" aria-live="polite" aria-atomic="true"></div>
+          </div>
+          <div id="player" class="seat"></div>
+        </div>
+      </div>
+      <div class="rail">
+        <div class="bar">
+          <div class="funds" id="funds"></div>
+          <div id="actions" aria-label="Play hand" role="group"></div>
+          <div id="assist"></div>
+        </div>
+      </div>
+    </section>
+    <section id="page" hidden></section>
+    <p id="warning" role="alert" hidden></p>
+    <noscript>Enable JavaScript to play Pocket 21.</noscript>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

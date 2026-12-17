@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 168">
+  <defs>
+    <pattern id="tile" width="14" height="14" patternUnits="userSpaceOnUse" x="4">
+      <path fill="none" stroke="#ebbc86" stroke-width=".65" d="M0 0l7 7 7-7M0 14l7-7 7 7M3 7l4 4 4-4-4-4z"/>
+      <circle fill="#f5dab0" cx="7" cy="7" r="1"/>
+    </pattern>
+    <g id="corner" fill="none" stroke="#f3d197" stroke-width="1.4">
+      <path d="M9 33Q26 31 33 9M9 29Q22 26 29 9M9 51l6-6V34M50 9l-6 6H33"/>
+      <path fill="#ecd099" stroke="none" d="M17 12l1.7 3.3L22 17l-3.3 1.7L17 22l-1.7-3.3L12 17l3.3-1.7Z"/>
+    </g>
+  </defs>
+  <rect width="120" height="168" rx="8" fill="#fff9e9"/>
+  <rect x="5" y="5" width="110" height="158" rx="4" fill="#922538"/>
+  <rect x="9" y="9" width="102" height="150" rx="2" fill="url(#tile)" stroke="#f1d197"/>
+  <path fill="#992d3f" d="M9 9h26L9 35zm102 0H85l26 26zM9 159h26L9 133zm102 0H85l26-26Z"/>
+  <use href="#corner"/><use href="#corner" transform="translate(120 0) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 168) scale(1 -1)"/><use href="#corner" transform="rotate(180 60 84)"/>
+  <g stroke="#f4d6a0" fill="#842033">
+    <path d="M60 31l9 19q20 4 21 21l11 13-11 13q-1 17-21 21l-9 19-9-19Q31 114 30 97L19 84l11-13q1-17 21-21Z" stroke-width="2"/>
+    <ellipse cx="60" cy="84" rx="26" ry="31" stroke-width="2"/>
+    <ellipse cx="60" cy="84" rx="23" ry="28" stroke-dasharray="1 2"/>
+  </g>
+  <path fill="#f6dca6" d="M60 64c-6 11-17 13-17 23 0 8 10 10 15 4-1 5-3 8-7 10h18q-6-3-7-10c5 6 15 4 15-4 0-10-11-12-17-23Zm0-24 3 6-3 5-3-5Zm0 77 3 5-3 6-3-6Z"/>
+  <path fill="#922538" d="M60 74q0 8 7 10-7 1-7 10-1-9-7-10 6-2 7-10"/>
+</svg>
